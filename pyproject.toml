@@ -1,0 +1,10 @@
+[project]
+name = "emailmcp"
+version = "0.1.0"
+description = "Email sending MCP server based on email_sender.py"
+readme = "README.md"
+requires-python = ">=3.10.1"
+dependencies = [
+    "mcp[cli]>=1.23.3",
+    "python-dotenv>=1.0.0",
+]

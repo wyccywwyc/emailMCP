@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/wyccywwyc-emailmcp-badge.png)](https://mseep.ai/app/wyccywwyc-emailmcp)
+
 # 📧 邮件发送 MCP 服务器
 
 基于 `email_sender.py` 工具类构建的邮件发送 MCP 服务器，支持通过 Model Context Protocol 发送邮件。
